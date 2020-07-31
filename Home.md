@@ -3,14 +3,14 @@
 Umožňuje stahovat a vykreslovat data z FKSDB.
 
 Základní syntaxe je
-`<fksdbexport
+<fksdbexport
     source="results.detail"
     param_contest="vyfuk"
     param_year="3"
     param_series="5"
     template="xslt"
     template_file="system:xsl:results.detail"
-></fksdbexport>`
+></fksdbexport>
 
 :!: Plugin vyžaduje mít nainstalován i plugin [[fksdownloader|fksdownloader]].
 
