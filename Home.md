@@ -1,4 +1,4 @@
-# Plugin fksdbexport ======
+# Plugin fksdbexport
 
 Umožňuje stahovat a vykreslovat data z FKSDB.
 
@@ -34,15 +34,15 @@ Základní syntaxe je
 
 ## Jak funguje obnovování
 
-### Automatické ====
+### Automatické
 
 Zobrazená data jsou renderována s platností zadanou v parametru ''expiration'', poté jsou data znovu stažena a vyrenderována.
 
-### Manuální ====
+### Manuální
 
 Nová data jsou stažena, jen tehdy, pokud je parametr ''version'' ostře větší než měla naposledy stažená verze. Parametr je celé číslo, doporučuji používat datum a nějaký sub, např. ''201404160''.
 
-### Poznámka ====
+### Poznámka
 
 Vzhledem k fugování cache Dokuwiki dojde k přerenderování pro expiraci nejkratšího intervalu na stránce (bo se renderuje celá stránka). Nicméně výsledek by měl vždy odpovídat požadavku (tj. málo trvalá data aktualizovaná, více trvalá data vykreslena ze stejného zdroje).
 
