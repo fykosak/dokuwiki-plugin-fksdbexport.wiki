@@ -16,7 +16,8 @@ Základní syntaxe je
 
 ## Parametry
 
-^ Název ^ Doména ^ Default ^ Význam ^
+| Název | Doména | Default | Význam |
+| --- | --- | --- | --- |
 | source | ''export1'', ''export2'', ''results.detail'', ''results.cummulative'', (''export'') | ''export1'' | datový zdroj (obecný export nebo výsledkovky) |
 | qid | string | null | QID pokud je zdojem export |
 | param_* | mixed | -- | obecné parametry pro export nebo výsledkovku (obvykle je nutný contest a year) |
